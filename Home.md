@@ -1,1 +1,1 @@
-Welcome to the HFFL wiki!
+Welcome to the HFFL Wiki Project's Github Wiki!
