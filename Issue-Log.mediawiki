@@ -8,3 +8,5 @@ This page will be a log of various issues during the development of the HFFL Wik
 <dl>✅ Resolved - Issues that have been corrected.</dl>
 
 <h2>Major Issues</h2>
+<h3><a href="1.0.2">1.0.2.</a></h3>
+* An unknown error caused an older version of the <a href="Styles.css>Styles.css</a> file to be loaded in and corrupted the local versions and the repo versions of the file.
