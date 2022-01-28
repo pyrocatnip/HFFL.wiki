@@ -1,0 +1,10 @@
+<h1>Issue Log</h1>
+
+This page will be a log of various issues during the development of the HFFL WikiProject. Issues will be separated into the following categories by severity:
+
+<dl>🚨 Severe - Extreme UI, element, etc.,  issues that cause noticeable problems or have serious unintended consequences.</dl>
+<dl>⚠️ Moderate - Fairly noticeable issues that may cause a few changes in the formatting of an article.</dl>
+<dl>❌ Minor - Smaller issues that may not have a noticeable effect on the end-user experience.</dl>
+<dl>✅ Resolved - Issues that have been corrected.</dl>
+
+<h2>Major Issues</h2>
