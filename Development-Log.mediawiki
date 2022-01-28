@@ -1,0 +1,27 @@
+This page is dedicated to planning the layout of the wiki and tracking the development of articles, templates, modules, etc.,
+
+<h1>Structure</h1>
+* NFL
+** Conference
+*** Divisions
+**** AFC North
+***** Baltimore Ravens
+** Seasons
+*** 2020 NFL season
+*** 2021 NFL season
+*** 2022 NFL season
+*** 2023 NFL Season
+*** 2024 NFL season
+*** 2025 NFL season
+*** 2026 NFL season
+*** 2027 NFL Season
+*** 2028 NFL season
+*** 2029 NFL season
+*** 2030 NFL season
+*** 2031 NFL Season
+*** 2032 NFL season
+*** 2033 NFL season
+*** 2034 NFL season
+** NFL Drafts
+*** 2033 NFL Draft
+*** 2034 NFL Draft
