@@ -3,9 +3,11 @@ This page is dedicated to planning the layout of the wiki and tracking the devel
 <h1>Structure</h1>
 * NFL
 ** Conference
-*** Divisions
-**** AFC North
-***** Baltimore Ravens
+*** American Football Conference
+**** Divisions
+***** AFC North
+****** Baltimore Ravens
+
 ** Seasons
 *** 2020 NFL season
 *** 2021 NFL season
@@ -22,6 +24,24 @@ This page is dedicated to planning the layout of the wiki and tracking the devel
 *** 2032 NFL season
 *** 2033 NFL season
 *** 2034 NFL season
+
 ** NFL Drafts
 *** 2033 NFL Draft
 *** 2034 NFL Draft
+
+** All-Pro Teams
+*** 2033 NFL All-Pro Team
+*** 2034 NFL All-Pro Team
+
+* Rosewood State University
+** Rosewood State Rosas football team
+*** Seasons
+**** (1913-Present)
+*** Head Coaches
+**** Emmanual McHale
+**** Leon Britton
+*** Players
+**** Leon Britton
+**** Scott Odom
+*** Leon Britton Stadium
+** Rosewood State Rosas tennis team
